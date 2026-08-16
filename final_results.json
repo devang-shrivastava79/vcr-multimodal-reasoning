@@ -1,0 +1,8 @@
+{
+  "zero_shot_q_to_a": 0.62,
+  "fine_tuned_q_to_a": 0.74,
+  "n_eval_examples": 50,
+  "training_steps": 500,
+  "training_examples": 500,
+  "model": "Qwen2.5-VL-3B-Instruct + LoRA"
+}
